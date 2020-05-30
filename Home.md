@@ -11,8 +11,10 @@
 
 ## Pasos
 1. Ejecutar mvn install de los proyectos:
-> * arcCore
-> * arcSec
+* arcCore
+* arcSec
+
+`Nota: si los tests fallan ejecutar -Dmaven.test.skip=true`
 
 2. Configurar en Eclipse la JDK 1.8
 
